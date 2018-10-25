@@ -9,7 +9,7 @@ In the following, we describe important tasks for usage of the benchmark collect
 
 The following steps are required for setting up D2D 
 1. Download of Data2Dynamics, e.g. from [https://github.com/Data2Dynamics/d2d/archive/master.zip](https://github.com/Data2Dynamics/d2d/archive/master.zip)
-2. Adding the D2D basic folder e.g. via addpath('D2D_LOCATION/d2d/arFramework3')
+2. Adding the D2D basic folder e.g. via `addpath('D2D_LOCATION/d2d/arFramework3')`
 3. Initialization of D2D via `arInit`
 
 Since D2D generates C-code which is compiled for usage in Matlab, the so-called mex compiler has to be properly configured in Matlab. 
