@@ -1,7 +1,7 @@
 Data2Dynamics (D2D) is a Matlab-based modelling framework tailored to ODE-based modelling of cellular processes.
 D2D offers comprehensive functionality and is available at [https://github.com/Data2Dynamics/d2d](https://github.com/Data2Dynamics/d2d).
 
-Data2Dynamics provides an comprehensive set of application and toy models, including the presented benchmark collection, which are stored in the folder "Examples". This comprises model and data definition in the D2D format.
+Data2Dynamics provides an large number of application models and toy models, including the presented benchmark collection. These models are stored in the folder "D2D_LOCATION/d2d/arFramework3/Examples". Each model folder comprises the definition of models and the mathematical link to the data in the D2D format.
 
 In the following, we describe important tasks for usage of the benchmark collection in D2D:
 
@@ -44,3 +44,5 @@ Compiling the model files in many cases only takes some seconds. However, there 
 If simulated data is intended to be used for benchmarking purpose instead of the experimental data it can be generated via
 `arSimuMeasurements`. This function generates data points at the same experimental conditions with normally distributed errors with the same standard deviation as specified in the model or data.
 
+## Exporting a model in the bechmark collection format
+`arExportBenchmark` provides the functionality to export an arbitrary D2D model in the workspace into the formats which are used in this repository.
