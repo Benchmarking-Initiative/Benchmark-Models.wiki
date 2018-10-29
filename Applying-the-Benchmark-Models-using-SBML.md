@@ -3,3 +3,6 @@ The Systems Biology Markup Language (SBML) is a general standard for defining mo
 As an example, we describe loading of a benchmark model using COPASI.
 
 1. (...)
+
+## Remarks
+We suggest testing proper implementation/loading by comparing your custom model simulations with the simulations which are provided in this benchmark collection as a reference. These noise-free simulations are provided in 'MODEL_NAME/data/*.xlsx' in sheet 'Simulation' for all experimental observations.
