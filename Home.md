@@ -12,6 +12,6 @@ BioRXiv (2018), [https://doi.org/10.1101/404590](https://doi.org/10.1101/404590)
 ## Usage of the Benchmark Collection
 
 The benchmark models can be used 
-1. Using the Data2Dynamics modelling framework as described here.
-2. Using Matlab Code for simulating the models as described here.
-3. Based your custom modelling software. Guidelines are provided here.
+1. Using the Data2Dynamics modelling framework as [[decribed here|Applying-the-Benchmark-Models-using-Data2Dynamics]].
+2. Using Matlab Code for simulating the models as [[described here|Applying-the-Benchmark-Models-using-Matlab]].
+3. Based your custom modelling software by using SBML. Guidelines are [[provided here|Applying-the-Benchmark-Models-using-SBML]].
