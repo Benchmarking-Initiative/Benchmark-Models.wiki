@@ -1,17 +1,21 @@
 At this page, it is illustrated how the benchmark models are used in Matlab based on the Becker model.
 
 ## Loading the Becker model and writing code for simulation
-The following command have to be applied for simulating the Becker model in Matlab:
+The following commands are sufficient for simulating the Becker model in Matlab:
 ```
 cd Benchmark-Models            % set working directory
 addpath('../Matlab_scripts/')  % add matlab function in folder Matlab_scripts to search path
 folder = 'Becker_Science2010'; % folder name of the model to be loaded
+
 [Is,ms,ds] = ReadBenchmarks(folder)  % loading of general info in Is, models in variable ms, data sets in variable ds
+
 m=ms(1);   % simulate 1st model 
 d=ds(1);   % simulate for the 1st data set
 ode_tolerances = 1e-6;
+
 status = WriteMatlabODEs(Is,m,d,ode_tolerances);    % writing ODE_call.m and ODE_file.m 
 ODE_call    % simulation and comparison with the reference simulation
+
 who         % shows all variables which are created in ODE_call
 ```
 
