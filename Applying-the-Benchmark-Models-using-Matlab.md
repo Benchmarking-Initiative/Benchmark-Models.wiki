@@ -15,6 +15,8 @@ The following functions are providedfor loading models and data in Matlab:
 ## Simulated data
 If simulated data is intended to be used for benchmarking purposes instead of the experimental data it can be generated via `...`. This function generates data points at the same experimental conditions with normally distributed errors with the same standard deviation as specified in the model or data.
 
+## Spline inputs in the Swameye model
+One benchmark model (Swameye et al.) requires an input function based on smoothing splines. We provide c functions `spline.c` and `spline_pos5.c` which can be found in folder 'Matlab_scripts' and can be compiled via `mex spline.c` and `mex spline_pos5.c` to guarantee that exactly the same spline functions are applied. 
 
 ## Remarks
 Please note, that our Matlab tools only provide functionality for basic simulations of the models. This might be very helpful for testing correct implementations. However, please note that these tools do not provide advanced numerical or methodological functionalilty (like forward- or adjoint sensitivities) which is usually essential for high-performance analysis. The generated code is only based on Matlab's `ode15s` integrator which might generate numerically inaccurate solutions without any additional methodological considerations.
