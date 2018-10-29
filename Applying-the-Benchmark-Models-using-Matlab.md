@@ -32,7 +32,13 @@ As example, we provide the ODE_call as generated for the Becker model [here|Matl
 
 
 ## Simulated data
-In some circumstances it might be intended to use simulated data for benchmarking purposes instead of the experimental data. Simulated data can be generated via `...`. This function generates data points at the same observables and time points as in the original data set(s). Moreover, normally distributed measurement errors are simulated with the same standard deviation as specified model or in the respective original data.
+In some circumstances it might be intended to use simulated data for benchmarking purposes instead of the experimental data. Simulated data can be generated via `SimulateExpData`, after calling `ReadDataFiles`. This function generates data points at the same observables and time points as in the original data set(s). Moreover, normally distributed measurement errors are simulated with the same standard deviation as specified model or in the respective original data.
+Example code
+```
+ds = SimulateExpData(ds,1); 
+%second input is noise of simulated data in multiples of std.dev of the known (fitted) model uncertainty
+%third input, if set, marks the randomseed
+```
 
 ## Spline inputs in the Swameye model
 One benchmark model (Swameye et al.) requires an input function based on smoothing splines. We provide c functions `spline.c` and `spline_pos5.c` which can be found in folder 'Matlab_scripts' and can be compiled via `mex spline.c` and `mex spline_pos5.c` to guarantee that exactly the same spline functions are applied. 
