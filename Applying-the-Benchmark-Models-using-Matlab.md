@@ -2,9 +2,9 @@
 
 One possibility for applying the presented benchmark models is based on Matlab without any modelling environment or toolbox. On this page we describe how the models can be used in the Matlab programming environment. 
 
-An alternative strategy based on Data2Dynamics (which also runs in Matlab) is decribed here.
+An alternative strategy based on Data2Dynamics (which also runs in Matlab) is [[decribed here|Applying-the-Benchmark-Models-using-Data2Dynamics]].
 
-Another alternative is using SBML (described here).
+Another alternative is using SBML ([[described here|Applying-the-Benchmark-Models-using-SBML]]).
 
 
 ## Loading the models in Matlab
