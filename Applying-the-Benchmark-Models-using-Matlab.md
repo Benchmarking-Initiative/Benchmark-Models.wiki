@@ -32,7 +32,7 @@ As example, we provide the ODE_call as generated for the Becker model [here|Matl
 
 
 ## Simulated data
-If simulated data is intended to be used for benchmarking purposes instead of the experimental data it can be generated via `...`. This function generates data points at the same experimental conditions with normally distributed errors with the same standard deviation as specified in the model or data.
+In some circumstances it might be intended to use simulated data for benchmarking purposes instead of the experimental data. Simulated data can be generated via `...`. This function generates data points at the same experimental conditions with normally distributed errors with the same standard deviation as specified in the model or data.
 
 ## Spline inputs in the Swameye model
 One benchmark model (Swameye et al.) requires an input function based on smoothing splines. We provide c functions `spline.c` and `spline_pos5.c` which can be found in folder 'Matlab_scripts' and can be compiled via `mex spline.c` and `mex spline_pos5.c` to guarantee that exactly the same spline functions are applied. 
