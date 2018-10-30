@@ -4,7 +4,7 @@ As an example, we describe loading of a benchmark model using COPASI.
 
 ## Loading SBML models in COPASI
 
-1. (...)
+We provide one SBML model for each corresponding data file in the subfolder SBML.The file can directly be improted under File/Import SBML. The parameters are already set to the optimal parameter values and the model can directly be simulated for these parameter values.
 
 ## Remarks
 In order to provide a clear 1:1 relationship between data sets and the respective mathematical model (which might comprise experiment specific parameters) we provide an individual SBML file for each data set.
