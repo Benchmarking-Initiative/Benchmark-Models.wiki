@@ -5,7 +5,7 @@ requirements are summarized and estimated parameters are provided.
 
 This benchmark collection has been published incluging example studies for illustrating the capabilities of the presented benchmark collection as preprint in
 
-* Helge Hass, Carolin Loos, Elba Raimundez Alvarez, Jens Timmer, ProfileJan Hasenauer, Clemens Kreutz
+* Helge Hass, Carolin Loos, Elba Raimundez Alvarez, Jens Timmer, Jan Hasenauer, Clemens Kreutz
 Benchmark Problems for Dynamic Modeling of Intracellular Processes
 BioRXiv (2018), [https://doi.org/10.1101/404590](https://doi.org/10.1101/404590) 
 
